@@ -1,0 +1,372 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Pretendard","Noto Sans KR",sans-serif;
+}
+
+body{
+    background:#eef3fb;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:430px;
+}
+
+.card{
+    background:#fff;
+    border-radius:24px;
+    padding:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ========================= */
+/* Header */
+/* ========================= */
+
+header{
+    text-align:center;
+}
+
+header h1{
+    font-size:30px;
+    color:#2563eb;
+    font-weight:700;
+}
+
+header h2{
+    margin-top:8px;
+    font-size:34px;
+    font-weight:800;
+}
+
+header h3{
+    margin-top:6px;
+    color:#666;
+    font-size:20px;
+    font-weight:500;
+}
+
+hr{
+    margin:25px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+/* ========================= */
+/* Profile */
+/* ========================= */
+
+.profile{
+    background:#f8fafc;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+}
+
+.profile-photo{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:42px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.label{
+    margin-top:15px;
+    color:#888;
+    font-size:15px;
+}
+
+.big-name{
+    margin-top:6px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.child-name{
+    margin-top:6px;
+    font-size:24px;
+    font-weight:600;
+}
+
+.qr{
+    margin-top:10px;
+    color:#666;
+    font-size:14px;
+}
+
+/* ========================= */
+/* Today */
+/* ========================= */
+
+.today-box{
+    margin-top:20px;
+    background:#edf4ff;
+    border-radius:18px;
+    padding:16px;
+    text-align:center;
+}
+
+.today-title{
+    color:#777;
+    font-size:14px;
+}
+
+#todayDate{
+    margin-top:5px;
+    font-size:22px;
+    font-weight:700;
+}
+
+#currentTime{
+    margin-top:5px;
+    color:#666;
+}
+
+/* ========================= */
+/* Button */
+/* ========================= */
+
+#startBtn{
+    margin-top:25px;
+    width:100%;
+    height:70px;
+    border:none;
+    border-radius:16px;
+    background:#22c55e;
+    color:#fff;
+    font-size:24px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s;
+}
+
+#startBtn:hover{
+    transform:scale(1.02);
+}
+
+#activityInfo{
+    margin-top:15px;
+    text-align:center;
+    color:#555;
+}
+
+/* ========================= */
+/* Summary */
+/* ========================= */
+
+.summary{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+}
+
+.summary-card{
+    flex:1;
+    background:#f8fafc;
+    border-radius:16px;
+    padding:16px;
+    text-align:center;
+}
+
+.summary-card div{
+    color:#777;
+    font-size:14px;
+}
+
+.summary-card strong{
+    display:block;
+    margin-top:8px;
+    font-size:24px;
+}
+/* ========================= */
+/* Location */
+/* ========================= */
+
+.location-box,
+.map-box,
+.photo-box,
+.history{
+
+    margin-top:20px;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+
+}
+
+.location-box h4,
+.map-box h4,
+.photo-box h4,
+.history h4{
+
+    margin-bottom:12px;
+
+    font-size:18px;
+
+    color:#333;
+
+}
+
+#location{
+
+    color:#555;
+
+    line-height:1.6;
+
+    font-size:15px;
+
+}
+
+/* ========================= */
+/* Map */
+/* ========================= */
+
+#map{
+    width:100%;
+    height:300px;
+    border-radius:15px;
+}
+
+/* ========================= */
+/* Photo */
+/* ========================= */
+
+#photoInput{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+#photoPreview{
+
+    width:100%;
+
+    margin-top:15px;
+
+    border-radius:14px;
+
+    display:none;
+
+    border:1px solid #ddd;
+
+}
+
+/* ========================= */
+/* History */
+/* ========================= */
+
+#todayHistory{
+
+    color:#666;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+/* ========================= */
+/* Footer */
+/* ========================= */
+
+footer{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media(max-width:480px){
+
+    body{
+
+        padding:12px;
+
+    }
+
+    .card{
+
+        padding:18px;
+
+    }
+
+    header h1{
+
+        font-size:26px;
+
+    }
+
+    header h2{
+
+        font-size:28px;
+
+    }
+
+    header h3{
+
+        font-size:18px;
+
+    }
+
+    .big-name{
+
+        font-size:26px;
+
+    }
+
+    .child-name{
+
+        font-size:22px;
+
+    }
+
+    #startBtn{
+
+        height:64px;
+
+        font-size:22px;
+
+    }
+
+    .summary{
+
+        flex-direction:column;
+
+    }
+
+}

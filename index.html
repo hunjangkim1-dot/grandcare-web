@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GrandCare 1.0</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=3ea61a21b72eb3225af9efab68f5c9d3"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <header>
+
+            <h1>해운대구</h1>
+            <h2>조부모 손주돌봄수당</h2>
+            <h3>전자활동일지</h3>
+
+        </header>
+
+        <hr>
+
+        <!-- 조부모 -->
+
+        <section class="profile">
+
+            <div class="profile-photo">
+                👵
+            </div>
+
+            <div class="label">조부모</div>
+
+            <div
+                id="grandparent-name"
+                class="big-name">
+
+                불러오는 중...
+
+            </div>
+
+            <div class="label">
+
+                손주
+
+            </div>
+
+            <div
+                id="grandchild-name"
+                class="child-name">
+
+                불러오는 중...
+
+            </div>
+
+            <div
+                id="qr-code"
+                class="qr">
+
+                QR
+
+            </div>
+
+        </section>
+
+        <!-- 날짜 -->
+
+        <section class="today-box">
+
+            <div class="today-title">
+
+                오늘
+
+            </div>
+
+            <div id="todayDate">
+
+                -
+
+            </div>
+
+            <div id="currentTime">
+
+                -
+
+            </div>
+
+        </section>
+
+        <!-- 시작 종료 -->
+
+        <button id="startBtn">
+
+            🟢 돌봄 시작하기
+
+        </button>
+
+        <div id="activityInfo"></div>
+
+        <!-- 인정시간 -->
+
+        <section class="summary">
+
+            <div class="summary-card">
+
+                <div>오늘 인정시간</div>
+
+                <strong id="todayHours">
+
+                    0시간
+
+                </strong>
+
+            </div>
+
+            <div class="summary-card">
+
+                <div>이번달 인정시간</div>
+
+                <strong id="monthHours">
+
+                    0시간
+
+                </strong>
+
+            </div>
+
+        </section>
+
+        <!-- GPS -->
+
+        <section class="location-box">
+
+            <h4>📍 현재 위치</h4>
+
+            <div id="location">
+
+                위치 확인중...
+
+            </div>
+
+        </section>
+
+        <!-- 지도 -->
+
+        <section class="map-box">
+
+            <h4>🗺 지도</h4>
+
+            <div id="map"></div>
+
+        </section>
+
+        <!-- 사진 -->
+
+        <section class="photo-box">
+
+            <h4>📷 활동사진</h4>
+
+            <input
+
+                type="file"
+
+                id="photoInput"
+
+                accept="image/*"
+
+                capture="environment">
+
+            <img
+
+                id="photoPreview"
+
+                alt="사진">
+
+        </section>
+
+        <!-- 활동 -->
+
+        <section class="history">
+
+            <h4>
+
+                오늘 활동
+
+            </h4>
+
+            <div id="todayHistory">
+
+                활동 내역이 없습니다.
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            해운대구 가족복지과
+
+            <br>
+
+            051-749-4356
+
+        </footer>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=3ea61a21b72eb3225af9efab68f5c9d3&autoload=false"></script>
+<script src="js/supabase.js"></script>
+<script src="js/gps.js"></script>
+<script src="js/photo.js"></script>
+<script src="js/history.js"></script>
+<script src="js/map.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
+
